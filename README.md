@@ -1,6 +1,10 @@
 # 🎬 Movie Recommendation System
 
-A web-based Movie Recommendation System built using **Python**, **Flask**, **Pandas**, and **Scikit-learn**. The application recommends similar movies based on genre similarity using **TF-IDF Vectorization** and **Cosine Similarity**.
+A web-based Movie Recommendation System built using **Python**, **Flask**, **Pandas**, and **Scikit-learn**. The application recommends similar movies based on genre similarity using **TF-IDF Vectorization** and **Cosine Similarity**.  
+
+**Author:** Abhishek SIngh  
+**Registration Number:** 23BAI10571  
+**Application Number:** IN26010634
 
 ## 📌 Project Overview
 
